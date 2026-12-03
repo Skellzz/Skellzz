@@ -10,5 +10,5 @@ Student Software Developer <br>
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![HTML](https://img.shields.io/badge/HTML-007ACC?style=for-the-badge)
 ![PHP](https://img.shields.io/badge/PHP-007ACC?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-008ACC?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-408ACC?style=for-the-badge)
 
