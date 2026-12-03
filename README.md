@@ -8,7 +8,7 @@ Student Software Developer <br>
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-007ACC?style=for-the-badge)
+![HTML](https://img.shields.io/badge/HTML-090ACC?style=for-the-badge)
 ![PHP](https://img.shields.io/badge/PHP-600ACC?style=for-the-badge)
 ![SQL](https://img.shields.io/badge/SQL-441ACC?style=for-the-badge)
 
